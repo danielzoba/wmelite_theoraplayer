@@ -19,7 +19,7 @@
 #ifndef _USE_TREMOR
 	#include <vorbis/vorbisfile.h>
 #else
-	#include <tremor/ivorbisfile.h>
+	#include <ivorbisfile.h>
 #endif
 
 #include "AudioPacketQueue.h"
