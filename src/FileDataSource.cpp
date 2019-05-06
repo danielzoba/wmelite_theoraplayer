@@ -29,7 +29,8 @@ namespace theoraplayer
 		{
 			fclose(file);
 		}
-		this->formatName = format.name;
+		// this->formatName = format.name;
+		this->formatName = THEORA_DECODER_NAME;
 	}
 
 	FileDataSource::~FileDataSource()
